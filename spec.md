@@ -1,4 +1,4 @@
-# Specification: AFK Agent Background Worker
+# Specification: Nightshift AFK Agent Background Worker
 
 ## 1. Objective
 
